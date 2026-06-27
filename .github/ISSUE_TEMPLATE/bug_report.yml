@@ -1,0 +1,46 @@
+name: Bug report
+description: Report something broken in the local app.
+title: "Bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not include private source files or sensitive AI chats.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the behavior you saw.
+      placeholder: The app did X when I expected Y.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use sample data where possible.
+      placeholder: |
+        1. Run npm run dev
+        2. Drop sample-data
+        3. Click Build Knowledge Pack
+        4. See...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+      placeholder: Chrome on macOS, Firefox on Windows, etc.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Avoid attaching private files. Use small synthetic examples instead.

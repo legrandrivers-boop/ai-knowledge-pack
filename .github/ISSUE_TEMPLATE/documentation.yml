@@ -1,0 +1,25 @@
+name: Documentation improvement
+description: Improve docs, examples, screenshots, or onboarding.
+title: "Docs: "
+labels:
+  - documentation
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Location
+      description: Which file, section, or screenshot needs improvement?
+      placeholder: README Quick Start, CONTRIBUTING setup, sample-data README, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is confusing or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change
+      description: Optional draft wording is welcome.

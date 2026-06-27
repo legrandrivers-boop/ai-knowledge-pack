@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI Knowledge Pack Markdown zip export</title>
+  <desc id="desc">A demo view of the Markdown zip contents produced by AI Knowledge Pack.</desc>
+  <rect width="1440" height="900" fill="#f5f3ed"/>
+  <rect x="118" y="80" width="1204" height="740" rx="10" fill="#fffdf8" stroke="#d8d2c3"/>
+  <text x="164" y="148" fill="#1e2422" font-family="Arial, sans-serif" font-size="38" font-weight="700">Export Markdown ZIP</text>
+  <text x="164" y="188" fill="#66716b" font-family="Arial, sans-serif" font-size="18">A portable folder of Markdown files ready for AI tools and knowledge bases.</text>
+
+  <rect x="164" y="238" width="470" height="486" rx="8" fill="#f5f3ed" stroke="#d8d2c3"/>
+  <text x="198" y="294" fill="#1e2422" font-family="Arial, sans-serif" font-size="24" font-weight="700">ai-knowledge-pack-2026-06-27.zip</text>
+  <g font-family="Courier New, monospace" font-size="17" fill="#1e2422">
+    <text x="198" y="354">README - Start Here.md</text>
+    <text x="198" y="394">AI Knowledge Pack.md</text>
+    <text x="198" y="434">00 Summary.md</text>
+    <text x="198" y="474">01 Business Context.md</text>
+    <text x="198" y="514">02 SOPs.md</text>
+    <text x="198" y="554">03 Prompt Library.md</text>
+    <text x="198" y="594">04 Workflow Register.md</text>
+    <text x="198" y="634">05 Automation Register.md</text>
+    <text x="198" y="674">06 Decision Log.md</text>
+    <text x="198" y="714">...plus Templates, Archive, Source Inventory</text>
+  </g>
+
+  <rect x="690" y="238" width="586" height="486" rx="8" fill="#1e2422"/>
+  <text x="726" y="294" fill="#ffffff" font-family="Courier New, monospace" font-size="22" font-weight="700">## Prompt Library</text>
+  <text x="726" y="348" fill="#d6e8dd" font-family="Courier New, monospace" font-size="16">### Operations Summary Prompt</text>
+  <text x="726" y="392" fill="#f5f3ed" font-family="Courier New, monospace" font-size="15">Source: sample-data/prompt-library.md</text>
+  <text x="726" y="432" fill="#f5f3ed" font-family="Courier New, monospace" font-size="15">Confidence: 89%</text>
+  <text x="726" y="490" fill="#f5f3ed" font-family="Courier New, monospace" font-size="15">You are an operations analyst.</text>
+  <text x="726" y="522" fill="#f5f3ed" font-family="Courier New, monospace" font-size="15">Turn the source notes into a concise</text>
+  <text x="726" y="554" fill="#f5f3ed" font-family="Courier New, monospace" font-size="15">operating summary for a non-technical founder.</text>
+  <rect x="726" y="624" width="250" height="52" rx="7" fill="#357a50"/>
+  <text x="851" y="657" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Markdown ready</text>
+</svg>

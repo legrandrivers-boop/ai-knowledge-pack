@@ -1,0 +1,21 @@
+{
+  "title": "AI planning chat export",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Business context: We run a small operations consultancy for service businesses. The target customer is an owner-led team with too many manual admin tasks and no clear SOP library."
+    },
+    {
+      "role": "assistant",
+      "content": "Recommended workflow: intake request -> classify urgency -> collect missing details -> assign owner -> confirm next action -> update the client-facing summary."
+    },
+    {
+      "role": "user",
+      "content": "Create a reusable prompt: You are an operations analyst. Review the notes below and extract client context, risks, decisions, SOP steps, and follow-up actions. Output Markdown with headings and bullet points."
+    },
+    {
+      "role": "assistant",
+      "content": "Decision record: We decided to keep the first release local-first because customer files may contain private operational details. Rationale: trust and speed matter more than synced accounts for the MVP."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI Knowledge Pack summary and preview</title>
+  <desc id="desc">The AI Knowledge Pack app after building a pack, showing summary metrics and category preview tabs.</desc>
+  <rect width="1440" height="900" fill="#f5f3ed"/>
+  <rect x="72" y="52" width="1296" height="796" rx="10" fill="#fffdf8" stroke="#d8d2c3"/>
+  <text x="104" y="116" fill="#1e2422" font-family="Arial, sans-serif" font-size="38" font-weight="700">AI Knowledge Pack</text>
+  <line x1="104" y1="150" x2="1336" y2="150" stroke="#d8d2c3"/>
+
+  <g transform="translate(104 190)">
+    <rect width="386" height="600" rx="8" fill="#fffdf8" stroke="#d8d2c3"/>
+    <text x="24" y="44" fill="#66716b" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 1</text>
+    <text x="24" y="72" fill="#1e2422" font-family="Arial, sans-serif" font-size="22" font-weight="700">Drop files</text>
+    <rect x="24" y="104" width="338" height="70" rx="7" fill="#f5f3ed" stroke="#d8d2c3"/>
+    <text x="54" y="136" fill="#1e2422" font-family="Arial, sans-serif" font-size="16" font-weight="700">sample-data/ai-chat-export.json</text>
+    <text x="54" y="158" fill="#66716b" font-family="Arial, sans-serif" font-size="13">84 words</text>
+    <rect x="24" y="190" width="338" height="70" rx="7" fill="#f5f3ed" stroke="#d8d2c3"/>
+    <text x="54" y="222" fill="#1e2422" font-family="Arial, sans-serif" font-size="16" font-weight="700">sample-data/customer-intake-sop.md</text>
+    <text x="54" y="244" fill="#66716b" font-family="Arial, sans-serif" font-size="13">116 words</text>
+    <rect x="24" y="276" width="338" height="70" rx="7" fill="#f5f3ed" stroke="#d8d2c3"/>
+    <text x="54" y="308" fill="#1e2422" font-family="Arial, sans-serif" font-size="16" font-weight="700">sample-data/prompt-library.md</text>
+    <text x="54" y="330" fill="#66716b" font-family="Arial, sans-serif" font-size="13">91 words</text>
+  </g>
+
+  <g transform="translate(526 190)">
+    <rect width="386" height="600" rx="8" fill="#fffdf8" stroke="#d8d2c3"/>
+    <text x="24" y="44" fill="#66716b" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 2</text>
+    <text x="24" y="72" fill="#1e2422" font-family="Arial, sans-serif" font-size="22" font-weight="700">Build Knowledge Pack</text>
+    <rect x="24" y="104" width="338" height="52" rx="6" fill="#2f6f7e"/>
+    <text x="193" y="136" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Build Knowledge Pack</text>
+    <rect x="24" y="180" width="338" height="244" rx="7" fill="#fffdf8" stroke="#d8d2c3"/>
+    <text x="48" y="214" fill="#1e2422" font-family="Arial, sans-serif" font-size="18" font-weight="700">Summary</text>
+    <g font-family="Arial, sans-serif" font-size="15">
+      <text x="48" y="254" fill="#66716b">Files scanned</text><text x="326" y="254" text-anchor="end" fill="#1e2422" font-weight="700">7</text>
+      <text x="48" y="292" fill="#66716b">Prompts found</text><text x="326" y="292" text-anchor="end" fill="#1e2422" font-weight="700">3</text>
+      <text x="48" y="330" fill="#66716b">SOPs found</text><text x="326" y="330" text-anchor="end" fill="#1e2422" font-weight="700">2</text>
+      <text x="48" y="368" fill="#66716b">Automations found</text><text x="326" y="368" text-anchor="end" fill="#1e2422" font-weight="700">2</text>
+      <text x="48" y="406" fill="#66716b">Decisions found</text><text x="326" y="406" text-anchor="end" fill="#1e2422" font-weight="700">2</text>
+    </g>
+    <rect x="24" y="448" width="338" height="44" rx="6" fill="#f5f3ed" stroke="#d8d2c3"/>
+    <text x="44" y="476" fill="#1e2422" font-family="Arial, sans-serif" font-size="15">Business Context</text>
+    <text x="326" y="476" text-anchor="end" fill="#2f6f7e" font-family="Arial, sans-serif" font-size="15" font-weight="700">2</text>
+    <rect x="24" y="504" width="338" height="44" rx="6" fill="#f5f3ed" stroke="#d8d2c3"/>
+    <text x="44" y="532" fill="#1e2422" font-family="Arial, sans-serif" font-size="15">Prompt Library</text>
+    <text x="326" y="532" text-anchor="end" fill="#2f6f7e" font-family="Arial, sans-serif" font-size="15" font-weight="700">3</text>
+  </g>
+
+  <g transform="translate(948 190)">
+    <rect width="386" height="600" rx="8" fill="#fffdf8" stroke="#d8d2c3"/>
+    <text x="24" y="44" fill="#66716b" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 3</text>
+    <text x="24" y="72" fill="#1e2422" font-family="Arial, sans-serif" font-size="22" font-weight="700">Download</text>
+    <rect x="24" y="104" width="338" height="52" rx="6" fill="#357a50"/>
+    <text x="193" y="136" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Export Markdown ZIP</text>
+    <rect x="24" y="180" width="338" height="48" rx="7" fill="#fffdf8" stroke="#d8d2c3"/>
+    <rect x="36" y="192" width="76" height="24" rx="5" fill="#2f6f7e"/><text x="74" y="209" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="12" font-weight="700">Summary</text>
+    <text x="128" y="209" fill="#66716b" font-family="Arial, sans-serif" font-size="12" font-weight="700">Full Pack</text>
+    <text x="196" y="209" fill="#66716b" font-family="Arial, sans-serif" font-size="12" font-weight="700">Prompts</text>
+    <rect x="24" y="228" width="338" height="308" rx="0" fill="#f5f3ed" stroke="#d8d2c3"/>
+    <text x="44" y="266" fill="#1e2422" font-family="Courier New, monospace" font-size="15" font-weight="700">## Summary</text>
+    <text x="44" y="304" fill="#1e2422" font-family="Courier New, monospace" font-size="13">- Files scanned: 7</text>
+    <text x="44" y="334" fill="#1e2422" font-family="Courier New, monospace" font-size="13">- Prompts found: 3</text>
+    <text x="44" y="364" fill="#1e2422" font-family="Courier New, monospace" font-size="13">- SOPs found: 2</text>
+    <text x="44" y="394" fill="#1e2422" font-family="Courier New, monospace" font-size="13">- Automations found: 2</text>
+    <text x="44" y="424" fill="#1e2422" font-family="Courier New, monospace" font-size="13">- Decisions found: 2</text>
+  </g>
+</svg>

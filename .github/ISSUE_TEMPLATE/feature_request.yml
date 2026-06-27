@@ -1,0 +1,48 @@
+name: Feature request
+description: Suggest a focused improvement.
+title: "Feature: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        AI Knowledge Pack is a local-first knowledge extraction tool, not a chat migration tool. Please frame requests around extracting, reviewing, or exporting portable knowledge.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user problem would this solve?
+      placeholder: Non-technical users need...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the smallest useful version.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Drag and drop
+        - File scanning
+        - Categorisation
+        - Preview
+        - Markdown export
+        - Sample data
+        - Documentation
+        - Accessibility
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: MVP constraints
+      options:
+        - label: This can work without accounts, cloud storage, payments, databases, or remote AI calls.
+          required: true

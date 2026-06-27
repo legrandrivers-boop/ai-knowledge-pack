@@ -1,0 +1,38 @@
+title: "[Idea] "
+labels:
+  - idea
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for early ideas. For confirmed, scoped work, open a feature request issue instead.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What should AI Knowledge Pack make easier?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Local parsing
+        - Categorisation
+        - Markdown export
+        - AI platform exports
+        - Obsidian or Notion workflows
+        - Contributor experience
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: fit
+    attributes:
+      label: Project fit
+      options:
+        - label: This is about extracting portable knowledge, not migrating full chat history.
+          required: true
+        - label: This can preserve the local-first privacy model.
+          required: true

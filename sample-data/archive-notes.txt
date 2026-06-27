@@ -1,0 +1,7 @@
+Launch notes from the first product review.
+
+The team liked the three-step flow because it keeps the app approachable for non-technical users. Several people asked for clearer language around what happens after files are dropped.
+
+The preview panel should stay readable even when the extracted pack is long. Category tabs are easier to scan than a single long page.
+
+Future work may include local import adapters, but the current release should avoid accounts, hosted storage, and remote processing.
